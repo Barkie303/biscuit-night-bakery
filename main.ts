@@ -24,9 +24,9 @@ cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
 if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
 
-// Caps mirror the scorer's gate: at most 4 screenshots of 256 KiB each, a bounded game/
-// tree, and a text budget for the dossier itself. Biscuit travels light: eight painted
-// scenes, one small cat, and a croissant that glows.
+// The gate allows four screenshots at 256 KiB apiece, a game/ tree under 48 MiB, and a
+// dossier text budget of 160 KiB. Bramble Village fits easily: the whole night shift —
+// bakery, market, mill, pond, oak, cave, tower, and green — weighs less than a loaf.
 const caps: DossierCaps = {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
